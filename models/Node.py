@@ -13,12 +13,3 @@ class Node:
 
     def __hash__(self) -> int:
         return hash(self.id)
-
-    # def get_id(self) -> str:
-    #     return self.id
-
-    # def get_weight(self) -> int:
-    #     return self.weight
-
-    # def get_ip_address(self) -> str:
-    #     return self.ip_address
