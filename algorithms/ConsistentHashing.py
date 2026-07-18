@@ -1,10 +1,3 @@
-"""
-Consistent Hashing — YOUR implementation.
-
-Fill in each TODO. Hints are included as comments. Try to solve each
-method before peeking at any of our earlier conversation — the goal is
-for you to derive the logic yourself.
-"""
 from algorithms.Router import Router
 import bisect
 import hashlib
@@ -66,8 +59,7 @@ class ConsistentHashRing(Router):
 
 
 if __name__ == "__main__":
-    # A quick sanity test you can run once you've filled everything in.
-    # Don't move on until this passes and makes sense to you.
+    # A quick sanity test.
     def md5_hash(s: str) -> int:
         return int(hashlib.md5(s.encode()).hexdigest(), 16)
 
